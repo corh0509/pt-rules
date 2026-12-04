@@ -18771,6 +18771,7 @@ payload:
   - '+.paywb.com'
   - '+.paywb.ru'
   - '+.payypal.com'
+  - '+.payzonaecom.com'
   - '+.pbabes.com'
   - '+.pbjar1205.pro'
   - '+.pbs.org'
